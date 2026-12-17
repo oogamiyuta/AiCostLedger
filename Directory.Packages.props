@@ -1,0 +1,8 @@
+<Project>
+  <!-- Central Package Management(CPM)。現時点で外部NuGetパッケージは使っていない。
+       パッケージを追加する場合はここでバージョンを一元管理すること。 -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+</Project>

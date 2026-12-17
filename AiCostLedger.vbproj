@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>AiCostLedger</RootNamespace>
+    <AssemblyName>AiCostLedger</AssemblyName>
+    <StartupObject>AiCostLedger.Program</StartupObject>
+    <MyType>Empty</MyType>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <Nullable>disable</Nullable>
+    <DebugType Condition="'$(Configuration)'=='Release'">none</DebugType>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>AI利用コスト台帳 (無料版)</Product>
+    <Description>AIサブスクとAPI料金を月別・用途別に見える化する台帳ツール「AI利用コスト台帳」無料版</Description>
+  </PropertyGroup>
+
+  <!-- 外部NuGetパッケージは使っていない(.NET 10標準ライブラリのみ)。
+       判断理由は THIRD-PARTY-NOTICES.md。Directory.Packages.props(CPM)は枠組みとして残す。 -->
+
+</Project>

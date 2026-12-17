@@ -1,0 +1,20 @@
+[
+  {
+    "Id": "sample000000000000000000000001",
+    "YearMonth": "2026-12",
+    "Service": "サンプルAIチャット",
+    "Category": "サブスク",
+    "Purpose": "調べもの",
+    "AmountYen": 1000,
+    "Memo": "ダミー"
+  },
+  {
+    "Id": "sample000000000000000000000002",
+    "YearMonth": "2026-12",
+    "Service": "サンプルAPI",
+    "Category": "API",
+    "Purpose": "開発",
+    "AmountYen": 1200,
+    "Memo": "ダミー"
+  }
+]

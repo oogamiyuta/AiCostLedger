@@ -1,0 +1,10 @@
+<Project>
+  <!-- 再現可能ビルド: NuGetロックファイル生成と脆弱性監査を有効化。
+       外部パッケージは未使用のため、現時点では監査対象なし。 -->
+  <PropertyGroup>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <NuGetAuditLevel>low</NuGetAuditLevel>
+  </PropertyGroup>
+</Project>
