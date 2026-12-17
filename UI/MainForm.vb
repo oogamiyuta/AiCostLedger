@@ -48,6 +48,13 @@ Public Class MainForm
         Entries = LedgerEngine.DummyData()
         History.Clear()
         RefreshAll()
+        ' 画面画像(DrawToBitmap)でDropDownListの文字が描かれないため、表示用に切り替える
+        CmbCategory.DropDownStyle = ComboBoxStyle.DropDown
+        CmbCategory.Text = "サブスク"
+        CmbFilterMonth.DropDownStyle = ComboBoxStyle.DropDown
+        CmbFilterMonth.Text = "すべての月"
+        CmbFilterPurpose.DropDownStyle = ComboBoxStyle.DropDown
+        CmbFilterPurpose.Text = "すべての用途"
         LblStatus.Text = "ダミーデータ表示中(保存されません)"
     End Sub
 
